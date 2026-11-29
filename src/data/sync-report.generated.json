@@ -4,24 +4,24 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "8abc0eeccf47a6209a6c659d5f75613420e31137"
+    "commit": "1237a9a911a786a4bd36dc570736f12d92f37fff"
   },
-  "generatedAt": "2026-11-28T15:17:31.246Z",
+  "generatedAt": "2026-11-29T15:20:18.044Z",
   "stats": {
-    "linesScanned": 2237,
-    "entriesDetected": 2132,
-    "valid": 2132,
+    "linesScanned": 2240,
+    "entriesDetected": 2135,
+    "valid": 2135,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1280,
-    "classified": 1074,
+    "withDescription": 1283,
+    "classified": 1075,
     "nameCollisionsKept": 0
   },
   "warnings": [
-    "line 195: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 966: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1278: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1910: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 196: unencoded quotes stripped from URL — \"Akshay Abraham\"",
+    "line 968: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1280: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1912: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "1 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -36,12 +36,12 @@
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 292
+      "count": 293
     },
     {
       "slug": "frontend",
       "label": "Frontend",
-      "count": 114
+      "count": 115
     },
     {
       "slug": "devops-cloud",
