@@ -4,24 +4,24 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "c2ca6fd6831f8232ac72dfa9557a220132c20f5c"
+    "commit": "13d6ce232d3b0a145176b6fdb0642ede1b465e5a"
   },
-  "generatedAt": "2026-11-30T18:49:38.822Z",
+  "generatedAt": "2026-12-03T06:44:05.644Z",
   "stats": {
-    "linesScanned": 2233,
-    "entriesDetected": 2128,
-    "valid": 2128,
+    "linesScanned": 2237,
+    "entriesDetected": 2132,
+    "valid": 2132,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1279,
-    "classified": 1072,
+    "withDescription": 1283,
+    "classified": 1075,
     "nameCollisionsKept": 0
   },
   "warnings": [
     "line 194: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 964: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1273: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1906: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 966: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1275: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1909: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "1 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -31,12 +31,12 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 623
+      "count": 625
     },
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 294
+      "count": 295
     },
     {
       "slug": "frontend",
@@ -56,7 +56,7 @@
     {
       "slug": "react",
       "label": "React",
-      "count": 64
+      "count": 65
     },
     {
       "slug": "mobile",
@@ -76,7 +76,7 @@
     {
       "slug": "nextjs",
       "label": "Next.js",
-      "count": 38
+      "count": 39
     },
     {
       "slug": "data",
@@ -94,13 +94,13 @@
       "count": 28
     },
     {
-      "slug": "security",
-      "label": "Security",
-      "count": 24
-    },
-    {
       "slug": "typescript",
       "label": "TypeScript",
+      "count": 25
+    },
+    {
+      "slug": "security",
+      "label": "Security",
       "count": 24
     },
     {
