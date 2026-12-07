@@ -4,24 +4,24 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "00b246a4910cdbf7beb2b93cc8ee58607065050f"
+    "commit": "d8c0d5798a7aa3296bb5f9af2adcfcc7e4c3b131"
   },
-  "generatedAt": "2026-12-04T14:33:54.200Z",
+  "generatedAt": "2026-12-07T18:53:15.677Z",
   "stats": {
-    "linesScanned": 2239,
-    "entriesDetected": 2135,
-    "valid": 2135,
+    "linesScanned": 2236,
+    "entriesDetected": 2132,
+    "valid": 2132,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1286,
-    "classified": 1078,
+    "withDescription": 1284,
+    "classified": 1074,
     "nameCollisionsKept": 0
   },
   "warnings": [
-    "line 195: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 968: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1277: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1911: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 196: unencoded quotes stripped from URL — \"Akshay Abraham\"",
+    "line 969: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1278: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1913: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "1 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -31,17 +31,17 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 628
+      "count": 627
     },
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 296
+      "count": 293
     },
     {
       "slug": "frontend",
       "label": "Frontend",
-      "count": 113
+      "count": 112
     },
     {
       "slug": "devops-cloud",
@@ -51,7 +51,7 @@
     {
       "slug": "backend",
       "label": "Backend",
-      "count": 69
+      "count": 68
     },
     {
       "slug": "react",
@@ -66,7 +66,7 @@
     {
       "slug": "student",
       "label": "Student",
-      "count": 48
+      "count": 50
     },
     {
       "slug": "design",
@@ -131,7 +131,7 @@
     {
       "slug": "blockchain",
       "label": "Blockchain",
-      "count": 11
+      "count": 10
     },
     {
       "slug": "wordpress",
