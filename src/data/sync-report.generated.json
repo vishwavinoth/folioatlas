@@ -4,24 +4,24 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "d9194c335cd100ae7deac7c71542f9f0a0013f20"
+    "commit": "d09e6d592f1680293224622e16c2917eee97ef7a"
   },
-  "generatedAt": "2026-12-08T17:56:43.847Z",
+  "generatedAt": "2026-12-09T20:20:34.784Z",
   "stats": {
-    "linesScanned": 2236,
-    "entriesDetected": 2132,
-    "valid": 2132,
+    "linesScanned": 2240,
+    "entriesDetected": 2136,
+    "valid": 2136,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1284,
-    "classified": 1074,
+    "withDescription": 1288,
+    "classified": 1078,
     "nameCollisionsKept": 0
   },
   "warnings": [
     "line 196: unencoded quotes stripped from URL — \"Akshay Abraham\"",
     "line 969: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1278: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1913: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 1279: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1917: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "1 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -31,17 +31,17 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 627
+      "count": 630
     },
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 293
+      "count": 295
     },
     {
       "slug": "frontend",
       "label": "Frontend",
-      "count": 112
+      "count": 113
     },
     {
       "slug": "devops-cloud",
@@ -76,7 +76,7 @@
     {
       "slug": "nextjs",
       "label": "Next.js",
-      "count": 39
+      "count": 40
     },
     {
       "slug": "data",
@@ -96,12 +96,17 @@
     {
       "slug": "typescript",
       "label": "TypeScript",
-      "count": 25
+      "count": 26
     },
     {
       "slug": "security",
       "label": "Security",
       "count": 24
+    },
+    {
+      "slug": "flutter",
+      "label": "Flutter",
+      "count": 16
     },
     {
       "slug": "java",
@@ -119,11 +124,6 @@
       "count": 15
     },
     {
-      "slug": "flutter",
-      "label": "Flutter",
-      "count": 15
-    },
-    {
       "slug": "php-laravel",
       "label": "PHP / Laravel",
       "count": 15
@@ -131,7 +131,7 @@
     {
       "slug": "blockchain",
       "label": "Blockchain",
-      "count": 10
+      "count": 11
     },
     {
       "slug": "wordpress",
@@ -151,7 +151,7 @@
     {
       "slug": "game-dev",
       "label": "Game Dev",
-      "count": 6
+      "count": 5
     },
     {
       "slug": "angular",
