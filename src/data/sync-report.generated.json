@@ -4,26 +4,26 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "d09e6d592f1680293224622e16c2917eee97ef7a"
+    "commit": "8230c2f8b85a8c073a4617fc9849b36d505d8237"
   },
-  "generatedAt": "2026-12-09T20:20:34.784Z",
+  "generatedAt": "2026-12-10T22:14:44.120Z",
   "stats": {
-    "linesScanned": 2240,
-    "entriesDetected": 2136,
-    "valid": 2136,
+    "linesScanned": 2243,
+    "entriesDetected": 2139,
+    "valid": 2139,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1288,
-    "classified": 1078,
+    "withDescription": 1291,
+    "classified": 1080,
     "nameCollisionsKept": 0
   },
   "warnings": [
     "line 196: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 969: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1279: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1917: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 971: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1281: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1920: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
-    "1 entr(ies) whose initial does not match the upstream section letter"
+    "2 entr(ies) whose initial does not match the upstream section letter"
   ],
   "quarantined": [],
   "duplicateCollisions": [],
@@ -31,7 +31,7 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 630
+      "count": 631
     },
     {
       "slug": "ai-ml",
@@ -151,7 +151,7 @@
     {
       "slug": "game-dev",
       "label": "Game Dev",
-      "count": 5
+      "count": 6
     },
     {
       "slug": "angular",
