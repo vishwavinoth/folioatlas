@@ -4,24 +4,24 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "8230c2f8b85a8c073a4617fc9849b36d505d8237"
+    "commit": "b743041e07b15ebe5cb6196faf1fac1c99f95fc3"
   },
-  "generatedAt": "2026-12-10T22:14:44.120Z",
+  "generatedAt": "2026-12-11T23:06:42.916Z",
   "stats": {
-    "linesScanned": 2243,
-    "entriesDetected": 2139,
-    "valid": 2139,
+    "linesScanned": 2246,
+    "entriesDetected": 2142,
+    "valid": 2142,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1291,
-    "classified": 1080,
+    "withDescription": 1293,
+    "classified": 1082,
     "nameCollisionsKept": 0
   },
   "warnings": [
     "line 196: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 971: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1281: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1920: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 973: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1283: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1923: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -31,7 +31,7 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 631
+      "count": 632
     },
     {
       "slug": "ai-ml",
@@ -46,12 +46,12 @@
     {
       "slug": "devops-cloud",
       "label": "DevOps & Cloud",
-      "count": 79
+      "count": 80
     },
     {
       "slug": "backend",
       "label": "Backend",
-      "count": 68
+      "count": 69
     },
     {
       "slug": "react",
@@ -76,7 +76,7 @@
     {
       "slug": "nextjs",
       "label": "Next.js",
-      "count": 40
+      "count": 41
     },
     {
       "slug": "data",
@@ -91,7 +91,7 @@
     {
       "slug": "freelance",
       "label": "Freelance",
-      "count": 28
+      "count": 27
     },
     {
       "slug": "typescript",
