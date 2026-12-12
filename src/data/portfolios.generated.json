@@ -4,16 +4,16 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "b743041e07b15ebe5cb6196faf1fac1c99f95fc3"
+    "commit": "9be938f0952d0181a7bfe86895cab2e875211514"
   },
-  "generatedAt": "2026-12-11T23:06:42.916Z",
+  "generatedAt": "2026-12-12T21:52:01.522Z",
   "stats": {
-    "linesScanned": 2246,
-    "entriesDetected": 2142,
-    "valid": 2142,
+    "linesScanned": 2247,
+    "entriesDetected": 2143,
+    "valid": 2143,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1293,
+    "withDescription": 1294,
     "classified": 1082,
     "nameCollisionsKept": 0
   },
@@ -25423,6 +25423,18 @@
       }
     },
     {
+      "id": "steve-odumbe-58fd095c",
+      "name": "Steve Odumbe",
+      "url": "https://www.steveodumbe.works/",
+      "description": "Software Developer | Communication, Design & Digital Systems",
+      "letter": "S",
+      "source": {
+        "repository": "emmabostian/developer-portfolios",
+        "file": "README.md",
+        "line": 1967
+      }
+    },
+    {
       "id": "stimmie-web-portfolio-1024a741",
       "name": "Stimmie Web Portfolio",
       "url": "https://web.stimmie.dev/",
@@ -25434,7 +25446,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1967
+        "line": 1968
       }
     },
     {
@@ -25450,7 +25462,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1968
+        "line": 1969
       }
     },
     {
@@ -25465,7 +25477,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1969
+        "line": 1970
       }
     },
     {
@@ -25476,7 +25488,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1970
+        "line": 1971
       }
     },
     {
@@ -25487,7 +25499,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1971
+        "line": 1972
       }
     },
     {
@@ -25502,7 +25514,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1972
+        "line": 1973
       }
     },
     {
@@ -25514,7 +25526,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1973
+        "line": 1974
       }
     },
     {
@@ -25530,7 +25542,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1974
+        "line": 1975
       }
     },
     {
@@ -25545,7 +25557,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1975
+        "line": 1976
       }
     },
     {
@@ -25562,7 +25574,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1976
+        "line": 1977
       }
     },
     {
@@ -25573,7 +25585,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1977
+        "line": 1978
       }
     },
     {
@@ -25588,7 +25600,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1978
+        "line": 1979
       }
     },
     {
@@ -25604,7 +25616,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1979
+        "line": 1980
       }
     },
     {
@@ -25620,7 +25632,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1980
+        "line": 1981
       }
     },
     {
@@ -25637,7 +25649,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1981
+        "line": 1982
       }
     },
     {
@@ -25652,7 +25664,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1982
+        "line": 1983
       }
     },
     {
@@ -25669,7 +25681,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1983
+        "line": 1984
       }
     },
     {
@@ -25681,7 +25693,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1984
+        "line": 1985
       }
     },
     {
@@ -25692,7 +25704,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1985
+        "line": 1986
       }
     },
     {
@@ -25707,7 +25719,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1986
+        "line": 1987
       }
     },
     {
@@ -25722,7 +25734,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1987
+        "line": 1988
       }
     },
     {
@@ -25738,7 +25750,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1988
+        "line": 1989
       }
     },
     {
@@ -25753,7 +25765,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1989
+        "line": 1990
       }
     },
     {
@@ -25768,7 +25780,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1990
+        "line": 1991
       }
     },
     {
@@ -25783,7 +25795,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1991
+        "line": 1992
       }
     },
     {
@@ -25795,7 +25807,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1992
+        "line": 1993
       }
     },
     {
@@ -25807,7 +25819,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1993
+        "line": 1994
       }
     },
     {
@@ -25823,7 +25835,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1994
+        "line": 1995
       }
     },
     {
@@ -25839,7 +25851,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1995
+        "line": 1996
       }
     },
     {
@@ -25855,7 +25867,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1996
+        "line": 1997
       }
     },
     {
@@ -25871,7 +25883,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1997
+        "line": 1998
       }
     },
     {
@@ -25886,7 +25898,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1998
+        "line": 1999
       }
     },
     {
@@ -25902,7 +25914,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 1999
+        "line": 2000
       }
     },
     {
@@ -25918,7 +25930,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2000
+        "line": 2001
       }
     },
     {
@@ -25929,7 +25941,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2001
+        "line": 2002
       }
     },
     {
@@ -25941,7 +25953,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2002
+        "line": 2003
       }
     },
     {
@@ -25953,7 +25965,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2003
+        "line": 2004
       }
     },
     {
@@ -25964,7 +25976,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2004
+        "line": 2005
       }
     },
     {
@@ -25975,7 +25987,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2005
+        "line": 2006
       }
     },
     {
@@ -25990,7 +26002,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2006
+        "line": 2007
       }
     },
     {
@@ -26001,7 +26013,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2010
+        "line": 2011
       }
     },
     {
@@ -26018,7 +26030,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2011
+        "line": 2012
       }
     },
     {
@@ -26033,7 +26045,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2012
+        "line": 2013
       }
     },
     {
@@ -26048,7 +26060,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2013
+        "line": 2014
       }
     },
     {
@@ -26064,7 +26076,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2014
+        "line": 2015
       }
     },
     {
@@ -26080,7 +26092,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2015
+        "line": 2016
       }
     },
     {
@@ -26092,7 +26104,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2016
+        "line": 2017
       }
     },
     {
@@ -26103,7 +26115,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2017
+        "line": 2018
       }
     },
     {
@@ -26115,7 +26127,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2018
+        "line": 2019
       }
     },
     {
@@ -26132,7 +26144,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2019
+        "line": 2020
       }
     },
     {
@@ -26143,7 +26155,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2020
+        "line": 2021
       }
     },
     {
@@ -26161,7 +26173,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2021
+        "line": 2022
       }
     },
     {
@@ -26172,7 +26184,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2022
+        "line": 2023
       }
     },
     {
@@ -26183,7 +26195,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2023
+        "line": 2024
       }
     },
     {
@@ -26194,7 +26206,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2024
+        "line": 2025
       }
     },
     {
@@ -26205,7 +26217,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2025
+        "line": 2026
       }
     },
     {
@@ -26217,7 +26229,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2026
+        "line": 2027
       }
     },
     {
@@ -26228,7 +26240,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2027
+        "line": 2028
       }
     },
     {
@@ -26239,7 +26251,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2028
+        "line": 2029
       }
     },
     {
@@ -26254,7 +26266,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2029
+        "line": 2030
       }
     },
     {
@@ -26265,7 +26277,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2030
+        "line": 2031
       }
     },
     {
@@ -26277,7 +26289,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2031
+        "line": 2032
       }
     },
     {
@@ -26288,7 +26300,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2032
+        "line": 2033
       }
     },
     {
@@ -26299,7 +26311,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2033
+        "line": 2034
       }
     },
     {
@@ -26314,7 +26326,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2034
+        "line": 2035
       }
     },
     {
@@ -26329,7 +26341,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2035
+        "line": 2036
       }
     },
     {
@@ -26340,7 +26352,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2036
+        "line": 2037
       }
     },
     {
@@ -26351,7 +26363,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2037
+        "line": 2038
       }
     },
     {
@@ -26366,7 +26378,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2038
+        "line": 2039
       }
     },
     {
@@ -26378,7 +26390,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2039
+        "line": 2040
       }
     },
     {
@@ -26389,7 +26401,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2040
+        "line": 2041
       }
     },
     {
@@ -26404,7 +26416,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2041
+        "line": 2042
       }
     },
     {
@@ -26415,7 +26427,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2042
+        "line": 2043
       }
     },
     {
@@ -26430,7 +26442,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2043
+        "line": 2044
       }
     },
     {
@@ -26442,7 +26454,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2044
+        "line": 2045
       }
     },
     {
@@ -26457,7 +26469,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2045
+        "line": 2046
       }
     },
     {
@@ -26468,7 +26480,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2046
+        "line": 2047
       }
     },
     {
@@ -26479,7 +26491,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2047
+        "line": 2048
       }
     },
     {
@@ -26494,7 +26506,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2048
+        "line": 2049
       }
     },
     {
@@ -26505,7 +26517,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2049
+        "line": 2050
       }
     },
     {
@@ -26516,7 +26528,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2050
+        "line": 2051
       }
     },
     {
@@ -26531,7 +26543,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2051
+        "line": 2052
       }
     },
     {
@@ -26546,7 +26558,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2052
+        "line": 2053
       }
     },
     {
@@ -26557,7 +26569,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2053
+        "line": 2054
       }
     },
     {
@@ -26572,7 +26584,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2054
+        "line": 2055
       }
     },
     {
@@ -26587,7 +26599,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2055
+        "line": 2056
       }
     },
     {
@@ -26602,7 +26614,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2056
+        "line": 2057
       }
     },
     {
@@ -26613,7 +26625,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2057
+        "line": 2058
       }
     },
     {
@@ -26624,7 +26636,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2058
+        "line": 2059
       }
     },
     {
@@ -26639,7 +26651,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2059
+        "line": 2060
       }
     },
     {
@@ -26656,7 +26668,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2060
+        "line": 2061
       }
     },
     {
@@ -26667,7 +26679,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2064
+        "line": 2065
       }
     },
     {
@@ -26678,7 +26690,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2065
+        "line": 2066
       }
     },
     {
@@ -26693,7 +26705,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2066
+        "line": 2067
       }
     },
     {
@@ -26704,7 +26716,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2067
+        "line": 2068
       }
     },
     {
@@ -26721,7 +26733,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2068
+        "line": 2069
       }
     },
     {
@@ -26732,7 +26744,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2069
+        "line": 2070
       }
     },
     {
@@ -26748,7 +26760,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2070
+        "line": 2071
       }
     },
     {
@@ -26763,7 +26775,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2071
+        "line": 2072
       }
     },
     {
@@ -26779,7 +26791,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2072
+        "line": 2073
       }
     },
     {
@@ -26790,7 +26802,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2073
+        "line": 2074
       }
     },
     {
@@ -26801,7 +26813,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2074
+        "line": 2075
       }
     },
     {
@@ -26817,7 +26829,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2075
+        "line": 2076
       }
     },
     {
@@ -26833,7 +26845,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2076
+        "line": 2077
       }
     },
     {
@@ -26844,7 +26856,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2077
+        "line": 2078
       }
     },
     {
@@ -26855,7 +26867,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2078
+        "line": 2079
       }
     },
     {
@@ -26870,7 +26882,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2079
+        "line": 2080
       }
     },
     {
@@ -26885,7 +26897,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2080
+        "line": 2081
       }
     },
     {
@@ -26896,7 +26908,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2081
+        "line": 2082
       }
     },
     {
@@ -26911,7 +26923,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2082
+        "line": 2083
       }
     },
     {
@@ -26923,7 +26935,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2083
+        "line": 2084
       }
     },
     {
@@ -26934,7 +26946,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2084
+        "line": 2085
       }
     },
     {
@@ -26950,7 +26962,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2088
+        "line": 2089
       }
     },
     {
@@ -26961,7 +26973,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2089
+        "line": 2090
       }
     },
     {
@@ -26972,7 +26984,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2090
+        "line": 2091
       }
     },
     {
@@ -26983,7 +26995,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2091
+        "line": 2092
       }
     },
     {
@@ -26998,7 +27010,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2092
+        "line": 2093
       }
     },
     {
@@ -27009,7 +27021,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2093
+        "line": 2094
       }
     },
     {
@@ -27024,7 +27036,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2094
+        "line": 2095
       }
     },
     {
@@ -27035,7 +27047,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2095
+        "line": 2096
       }
     },
     {
@@ -27057,7 +27069,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2096
+        "line": 2097
       }
     },
     {
@@ -27072,7 +27084,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2097
+        "line": 2098
       }
     },
     {
@@ -27087,7 +27099,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2098
+        "line": 2099
       }
     },
     {
@@ -27102,7 +27114,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2099
+        "line": 2100
       }
     },
     {
@@ -27117,7 +27129,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2100
+        "line": 2101
       }
     },
     {
@@ -27133,7 +27145,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2101
+        "line": 2102
       }
     },
     {
@@ -27144,7 +27156,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2102
+        "line": 2103
       }
     },
     {
@@ -27160,7 +27172,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2103
+        "line": 2104
       }
     },
     {
@@ -27171,7 +27183,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2104
+        "line": 2105
       }
     },
     {
@@ -27182,7 +27194,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2105
+        "line": 2106
       }
     },
     {
@@ -27193,7 +27205,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2106
+        "line": 2107
       }
     },
     {
@@ -27208,7 +27220,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2107
+        "line": 2108
       }
     },
     {
@@ -27219,7 +27231,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2108
+        "line": 2109
       }
     },
     {
@@ -27235,7 +27247,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2109
+        "line": 2110
       }
     },
     {
@@ -27251,7 +27263,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2110
+        "line": 2111
       }
     },
     {
@@ -27262,7 +27274,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2111
+        "line": 2112
       }
     },
     {
@@ -27273,7 +27285,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2112
+        "line": 2113
       }
     },
     {
@@ -27284,7 +27296,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2113
+        "line": 2114
       }
     },
     {
@@ -27300,7 +27312,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2114
+        "line": 2115
       }
     },
     {
@@ -27311,7 +27323,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2115
+        "line": 2116
       }
     },
     {
@@ -27322,7 +27334,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2116
+        "line": 2117
       }
     },
     {
@@ -27333,7 +27345,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2117
+        "line": 2118
       }
     },
     {
@@ -27348,7 +27360,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2118
+        "line": 2119
       }
     },
     {
@@ -27359,7 +27371,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2119
+        "line": 2120
       }
     },
     {
@@ -27370,7 +27382,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2120
+        "line": 2121
       }
     },
     {
@@ -27386,7 +27398,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2121
+        "line": 2122
       }
     },
     {
@@ -27397,7 +27409,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2122
+        "line": 2123
       }
     },
     {
@@ -27408,7 +27420,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2123
+        "line": 2124
       }
     },
     {
@@ -27426,7 +27438,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2124
+        "line": 2125
       }
     },
     {
@@ -27437,7 +27449,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2125
+        "line": 2126
       }
     },
     {
@@ -27448,7 +27460,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2126
+        "line": 2127
       }
     },
     {
@@ -27459,7 +27471,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2127
+        "line": 2128
       }
     },
     {
@@ -27474,7 +27486,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2128
+        "line": 2129
       }
     },
     {
@@ -27486,7 +27498,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2129
+        "line": 2130
       }
     },
     {
@@ -27497,7 +27509,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2130
+        "line": 2131
       }
     },
     {
@@ -27508,7 +27520,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2131
+        "line": 2132
       }
     },
     {
@@ -27523,7 +27535,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2132
+        "line": 2133
       }
     },
     {
@@ -27539,7 +27551,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2133
+        "line": 2134
       }
     },
     {
@@ -27554,7 +27566,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2134
+        "line": 2135
       }
     },
     {
@@ -27565,7 +27577,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2135
+        "line": 2136
       }
     },
     {
@@ -27580,7 +27592,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2136
+        "line": 2137
       }
     },
     {
@@ -27595,7 +27607,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2137
+        "line": 2138
       }
     },
     {
@@ -27606,7 +27618,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2138
+        "line": 2139
       }
     },
     {
@@ -27618,7 +27630,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2139
+        "line": 2140
       }
     },
     {
@@ -27633,7 +27645,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2140
+        "line": 2141
       }
     },
     {
@@ -27648,7 +27660,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2141
+        "line": 2142
       }
     },
     {
@@ -27659,7 +27671,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2142
+        "line": 2143
       }
     },
     {
@@ -27671,7 +27683,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2143
+        "line": 2144
       }
     },
     {
@@ -27688,7 +27700,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2144
+        "line": 2145
       }
     },
     {
@@ -27704,7 +27716,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2145
+        "line": 2146
       }
     },
     {
@@ -27721,7 +27733,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2146
+        "line": 2147
       }
     },
     {
@@ -27732,7 +27744,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2147
+        "line": 2148
       }
     },
     {
@@ -27743,7 +27755,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2148
+        "line": 2149
       }
     },
     {
@@ -27754,7 +27766,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2149
+        "line": 2150
       }
     },
     {
@@ -27765,7 +27777,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2150
+        "line": 2151
       }
     },
     {
@@ -27776,7 +27788,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2151
+        "line": 2152
       }
     },
     {
@@ -27792,7 +27804,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2152
+        "line": 2153
       }
     },
     {
@@ -27808,7 +27820,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2153
+        "line": 2154
       }
     },
     {
@@ -27823,7 +27835,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2154
+        "line": 2155
       }
     },
     {
@@ -27834,7 +27846,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2155
+        "line": 2156
       }
     },
     {
@@ -27845,7 +27857,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2156
+        "line": 2157
       }
     },
     {
@@ -27861,7 +27873,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2157
+        "line": 2158
       }
     },
     {
@@ -27876,7 +27888,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2158
+        "line": 2159
       }
     },
     {
@@ -27891,7 +27903,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2159
+        "line": 2160
       }
     },
     {
@@ -27902,7 +27914,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2160
+        "line": 2161
       }
     },
     {
@@ -27917,7 +27929,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2161
+        "line": 2162
       }
     },
     {
@@ -27929,7 +27941,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2162
+        "line": 2163
       }
     },
     {
@@ -27941,7 +27953,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2163
+        "line": 2164
       }
     },
     {
@@ -27959,7 +27971,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2167
+        "line": 2168
       }
     },
     {
@@ -27974,7 +27986,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2168
+        "line": 2169
       }
     },
     {
@@ -27990,7 +28002,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2169
+        "line": 2170
       }
     },
     {
@@ -28008,7 +28020,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2170
+        "line": 2171
       }
     },
     {
@@ -28019,7 +28031,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2171
+        "line": 2172
       }
     },
     {
@@ -28034,7 +28046,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2172
+        "line": 2173
       }
     },
     {
@@ -28053,7 +28065,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2173
+        "line": 2174
       }
     },
     {
@@ -28070,7 +28082,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2174
+        "line": 2175
       }
     },
     {
@@ -28085,7 +28097,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2175
+        "line": 2176
       }
     },
     {
@@ -28100,7 +28112,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2176
+        "line": 2177
       }
     },
     {
@@ -28111,7 +28123,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2177
+        "line": 2178
       }
     },
     {
@@ -28127,7 +28139,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2178
+        "line": 2179
       }
     },
     {
@@ -28138,7 +28150,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2179
+        "line": 2180
       }
     },
     {
@@ -28149,7 +28161,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2180
+        "line": 2181
       }
     },
     {
@@ -28164,7 +28176,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2181
+        "line": 2182
       }
     },
     {
@@ -28175,7 +28187,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2182
+        "line": 2183
       }
     },
     {
@@ -28186,7 +28198,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2183
+        "line": 2184
       }
     },
     {
@@ -28201,7 +28213,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2187
+        "line": 2188
       }
     },
     {
@@ -28217,7 +28229,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2191
+        "line": 2192
       }
     },
     {
@@ -28232,7 +28244,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2192
+        "line": 2193
       }
     },
     {
@@ -28243,7 +28255,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2193
+        "line": 2194
       }
     },
     {
@@ -28254,7 +28266,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2194
+        "line": 2195
       }
     },
     {
@@ -28265,7 +28277,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2195
+        "line": 2196
       }
     },
     {
@@ -28276,7 +28288,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2196
+        "line": 2197
       }
     },
     {
@@ -28291,7 +28303,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2197
+        "line": 2198
       }
     },
     {
@@ -28306,7 +28318,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2198
+        "line": 2199
       }
     },
     {
@@ -28323,7 +28335,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2199
+        "line": 2200
       }
     },
     {
@@ -28334,7 +28346,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2200
+        "line": 2201
       }
     },
     {
@@ -28350,7 +28362,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2201
+        "line": 2202
       }
     },
     {
@@ -28366,7 +28378,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2202
+        "line": 2203
       }
     },
     {
@@ -28381,7 +28393,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2203
+        "line": 2204
       }
     },
     {
@@ -28396,7 +28408,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2204
+        "line": 2205
       }
     },
     {
@@ -28407,7 +28419,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2205
+        "line": 2206
       }
     },
     {
@@ -28424,7 +28436,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2206
+        "line": 2207
       }
     },
     {
@@ -28435,7 +28447,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2207
+        "line": 2208
       }
     },
     {
@@ -28446,7 +28458,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2208
+        "line": 2209
       }
     },
     {
@@ -28461,7 +28473,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2209
+        "line": 2210
       }
     },
     {
@@ -28476,7 +28488,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2210
+        "line": 2211
       }
     },
     {
@@ -28491,7 +28503,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2211
+        "line": 2212
       }
     },
     {
@@ -28502,7 +28514,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2212
+        "line": 2213
       }
     },
     {
@@ -28518,7 +28530,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2213
+        "line": 2214
       }
     },
     {
@@ -28534,7 +28546,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2214
+        "line": 2215
       }
     },
     {
@@ -28545,7 +28557,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2215
+        "line": 2216
       }
     },
     {
@@ -28556,7 +28568,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2216
+        "line": 2217
       }
     },
     {
@@ -28571,7 +28583,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2217
+        "line": 2218
       }
     },
     {
@@ -28586,7 +28598,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2218
+        "line": 2219
       }
     },
     {
@@ -28598,7 +28610,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2219
+        "line": 2220
       }
     },
     {
@@ -28610,7 +28622,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2220
+        "line": 2221
       }
     },
     {
@@ -28625,7 +28637,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2221
+        "line": 2222
       }
     },
     {
@@ -28636,7 +28648,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2222
+        "line": 2223
       }
     },
     {
@@ -28647,7 +28659,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2223
+        "line": 2224
       }
     },
     {
@@ -28663,7 +28675,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2224
+        "line": 2225
       }
     },
     {
@@ -28674,7 +28686,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2225
+        "line": 2226
       }
     },
     {
@@ -28685,7 +28697,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2226
+        "line": 2227
       }
     },
     {
@@ -28696,7 +28708,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2230
+        "line": 2231
       }
     },
     {
@@ -28712,7 +28724,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2231
+        "line": 2232
       }
     },
     {
@@ -28728,7 +28740,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2232
+        "line": 2233
       }
     },
     {
@@ -28743,7 +28755,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2233
+        "line": 2234
       }
     },
     {
@@ -28758,7 +28770,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2234
+        "line": 2235
       }
     },
     {
@@ -28773,7 +28785,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2235
+        "line": 2236
       }
     },
     {
@@ -28785,7 +28797,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2236
+        "line": 2237
       }
     },
     {
@@ -28796,7 +28808,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2237
+        "line": 2238
       }
     },
     {
@@ -28807,7 +28819,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2238
+        "line": 2239
       }
     },
     {
@@ -28818,7 +28830,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2239
+        "line": 2240
       }
     },
     {
@@ -28833,7 +28845,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2240
+        "line": 2241
       }
     },
     {
@@ -28844,7 +28856,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2241
+        "line": 2242
       }
     },
     {
@@ -28860,7 +28872,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2242
+        "line": 2243
       }
     },
     {
@@ -28875,7 +28887,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2243
+        "line": 2244
       }
     },
     {
@@ -28890,7 +28902,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2244
+        "line": 2245
       }
     },
     {
@@ -28901,7 +28913,7 @@
       "source": {
         "repository": "emmabostian/developer-portfolios",
         "file": "README.md",
-        "line": 2245
+        "line": 2246
       }
     }
   ]
