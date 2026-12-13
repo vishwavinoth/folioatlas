@@ -4,24 +4,24 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "9be938f0952d0181a7bfe86895cab2e875211514"
+    "commit": "a518ef7cea0e1f0eeff13eddbddff85bffd912b8"
   },
-  "generatedAt": "2026-12-12T21:52:01.522Z",
+  "generatedAt": "2026-12-13T21:09:49.339Z",
   "stats": {
-    "linesScanned": 2247,
-    "entriesDetected": 2143,
-    "valid": 2143,
+    "linesScanned": 2251,
+    "entriesDetected": 2147,
+    "valid": 2147,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1294,
-    "classified": 1082,
+    "withDescription": 1298,
+    "classified": 1086,
     "nameCollisionsKept": 0
   },
   "warnings": [
-    "line 196: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 973: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1283: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1923: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 195: unencoded quotes stripped from URL — \"Akshay Abraham\"",
+    "line 974: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1284: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1927: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -31,22 +31,22 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 632
+      "count": 635
     },
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 295
+      "count": 297
     },
     {
       "slug": "frontend",
       "label": "Frontend",
-      "count": 113
+      "count": 112
     },
     {
       "slug": "devops-cloud",
       "label": "DevOps & Cloud",
-      "count": 80
+      "count": 81
     },
     {
       "slug": "backend",
@@ -56,7 +56,7 @@
     {
       "slug": "react",
       "label": "React",
-      "count": 65
+      "count": 67
     },
     {
       "slug": "mobile",
@@ -71,12 +71,12 @@
     {
       "slug": "design",
       "label": "Design",
-      "count": 44
+      "count": 45
     },
     {
       "slug": "nextjs",
       "label": "Next.js",
-      "count": 41
+      "count": 43
     },
     {
       "slug": "data",
@@ -86,7 +86,7 @@
     {
       "slug": "python",
       "label": "Python",
-      "count": 29
+      "count": 30
     },
     {
       "slug": "freelance",
@@ -96,12 +96,17 @@
     {
       "slug": "typescript",
       "label": "TypeScript",
-      "count": 26
+      "count": 27
     },
     {
       "slug": "security",
       "label": "Security",
       "count": 24
+    },
+    {
+      "slug": "nodejs",
+      "label": "Node.js",
+      "count": 17
     },
     {
       "slug": "flutter",
@@ -111,11 +116,6 @@
     {
       "slug": "java",
       "label": "Java",
-      "count": 16
-    },
-    {
-      "slug": "nodejs",
-      "label": "Node.js",
       "count": 16
     },
     {
@@ -159,6 +159,11 @@
       "count": 3
     },
     {
+      "slug": "javascript",
+      "label": "JavaScript",
+      "count": 3
+    },
+    {
       "slug": "salesforce",
       "label": "Salesforce",
       "count": 3
@@ -166,11 +171,6 @@
     {
       "slug": "golang",
       "label": "Go",
-      "count": 2
-    },
-    {
-      "slug": "javascript",
-      "label": "JavaScript",
       "count": 2
     },
     {
