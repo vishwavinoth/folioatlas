@@ -4,24 +4,25 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "096ebc966936efdfc429f4d02c6868ad3cebfcfe"
+    "commit": "fbf4aa049e8bc3d868d94b906b7f2c8bc028a781"
   },
-  "generatedAt": "2026-12-15T01:07:16.693Z",
+  "generatedAt": "2026-12-16T02:05:47.979Z",
   "stats": {
-    "linesScanned": 2250,
-    "entriesDetected": 2146,
-    "valid": 2146,
+    "linesScanned": 2252,
+    "entriesDetected": 2148,
+    "valid": 2148,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1302,
-    "classified": 1090,
+    "withDescription": 1304,
+    "classified": 1092,
     "nameCollisionsKept": 0
   },
   "warnings": [
     "line 194: unencoded quotes stripped from URL — \"Akshay Abraham\"",
     "line 971: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1280: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1924: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 1281: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1345: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
+    "line 1926: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -31,7 +32,7 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 638
+      "count": 639
     },
     {
       "slug": "ai-ml",
@@ -51,17 +52,17 @@
     {
       "slug": "backend",
       "label": "Backend",
-      "count": 69
+      "count": 70
     },
     {
       "slug": "react",
       "label": "React",
-      "count": 67
+      "count": 68
     },
     {
       "slug": "mobile",
       "label": "Mobile",
-      "count": 58
+      "count": 60
     },
     {
       "slug": "student",
@@ -131,7 +132,7 @@
     {
       "slug": "blockchain",
       "label": "Blockchain",
-      "count": 11
+      "count": 12
     },
     {
       "slug": "wordpress",
