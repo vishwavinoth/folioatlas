@@ -4,25 +4,25 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "fbf4aa049e8bc3d868d94b906b7f2c8bc028a781"
+    "commit": "4676201d8714ea746eca4fff26f453ac9101aac0"
   },
-  "generatedAt": "2026-12-16T02:05:47.979Z",
+  "generatedAt": "2026-12-17T12:41:50.935Z",
   "stats": {
-    "linesScanned": 2252,
-    "entriesDetected": 2148,
-    "valid": 2148,
+    "linesScanned": 2254,
+    "entriesDetected": 2150,
+    "valid": 2150,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1304,
-    "classified": 1092,
+    "withDescription": 1306,
+    "classified": 1093,
     "nameCollisionsKept": 0
   },
   "warnings": [
     "line 194: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 971: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1281: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1345: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
-    "line 1926: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 973: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1283: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1347: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
+    "line 1928: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -32,12 +32,12 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 639
+      "count": 640
     },
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 300
+      "count": 301
     },
     {
       "slug": "frontend",
