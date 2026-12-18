@@ -4,25 +4,25 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "4676201d8714ea746eca4fff26f453ac9101aac0"
+    "commit": "638f643ffdd428ea161e9f492f208bafbc7ba461"
   },
-  "generatedAt": "2026-12-17T12:41:50.935Z",
+  "generatedAt": "2026-12-18T12:19:02.627Z",
   "stats": {
-    "linesScanned": 2254,
-    "entriesDetected": 2150,
-    "valid": 2150,
+    "linesScanned": 2258,
+    "entriesDetected": 2154,
+    "valid": 2154,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1306,
-    "classified": 1093,
+    "withDescription": 1310,
+    "classified": 1096,
     "nameCollisionsKept": 0
   },
   "warnings": [
-    "line 194: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 973: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1283: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1347: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
-    "line 1928: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 195: unencoded quotes stripped from URL — \"Akshay Abraham\"",
+    "line 975: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1285: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1349: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
+    "line 1930: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -32,12 +32,12 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 640
+      "count": 642
     },
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 301
+      "count": 303
     },
     {
       "slug": "frontend",
@@ -57,7 +57,7 @@
     {
       "slug": "react",
       "label": "React",
-      "count": 68
+      "count": 69
     },
     {
       "slug": "mobile",
@@ -77,7 +77,7 @@
     {
       "slug": "nextjs",
       "label": "Next.js",
-      "count": 43
+      "count": 44
     },
     {
       "slug": "data",
@@ -90,13 +90,13 @@
       "count": 30
     },
     {
-      "slug": "freelance",
-      "label": "Freelance",
-      "count": 27
-    },
-    {
       "slug": "typescript",
       "label": "TypeScript",
+      "count": 28
+    },
+    {
+      "slug": "freelance",
+      "label": "Freelance",
       "count": 27
     },
     {
@@ -107,7 +107,7 @@
     {
       "slug": "nodejs",
       "label": "Node.js",
-      "count": 17
+      "count": 18
     },
     {
       "slug": "flutter",
@@ -140,14 +140,14 @@
       "count": 9
     },
     {
-      "slug": "vue",
-      "label": "Vue",
+      "slug": "founder",
+      "label": "Founder",
       "count": 7
     },
     {
-      "slug": "founder",
-      "label": "Founder",
-      "count": 6
+      "slug": "vue",
+      "label": "Vue",
+      "count": 7
     },
     {
       "slug": "game-dev",
