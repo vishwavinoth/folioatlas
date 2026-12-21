@@ -4,25 +4,25 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "181e5f4cba41ae34f58081e0b102fd502cb67099"
+    "commit": "d87c5d38024ffab30a207f2c6a87506d03f3c87b"
   },
-  "generatedAt": "2026-12-19T11:44:07.486Z",
+  "generatedAt": "2026-12-21T14:42:32.429Z",
   "stats": {
-    "linesScanned": 2258,
-    "entriesDetected": 2154,
-    "valid": 2154,
+    "linesScanned": 2252,
+    "entriesDetected": 2148,
+    "valid": 2148,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1310,
-    "classified": 1096,
+    "withDescription": 1305,
+    "classified": 1090,
     "nameCollisionsKept": 0
   },
   "warnings": [
-    "line 195: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 975: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1285: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1349: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
-    "line 1930: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 192: unencoded quotes stripped from URL — \"Akshay Abraham\"",
+    "line 969: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1279: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1344: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
+    "line 1924: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -32,7 +32,7 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 642
+      "count": 641
     },
     {
       "slug": "ai-ml",
@@ -42,12 +42,12 @@
     {
       "slug": "frontend",
       "label": "Frontend",
-      "count": 112
+      "count": 111
     },
     {
       "slug": "devops-cloud",
       "label": "DevOps & Cloud",
-      "count": 82
+      "count": 81
     },
     {
       "slug": "backend",
@@ -57,22 +57,22 @@
     {
       "slug": "react",
       "label": "React",
-      "count": 69
+      "count": 68
     },
     {
       "slug": "mobile",
       "label": "Mobile",
-      "count": 60
+      "count": 59
     },
     {
       "slug": "student",
       "label": "Student",
-      "count": 50
+      "count": 47
     },
     {
       "slug": "design",
       "label": "Design",
-      "count": 45
+      "count": 46
     },
     {
       "slug": "nextjs",
@@ -82,7 +82,7 @@
     {
       "slug": "data",
       "label": "Data",
-      "count": 33
+      "count": 32
     },
     {
       "slug": "python",
@@ -97,7 +97,7 @@
     {
       "slug": "freelance",
       "label": "Freelance",
-      "count": 27
+      "count": 26
     },
     {
       "slug": "security",
@@ -127,7 +127,7 @@
     {
       "slug": "php-laravel",
       "label": "PHP / Laravel",
-      "count": 15
+      "count": 14
     },
     {
       "slug": "blockchain",
@@ -137,7 +137,7 @@
     {
       "slug": "wordpress",
       "label": "WordPress",
-      "count": 9
+      "count": 8
     },
     {
       "slug": "founder",
