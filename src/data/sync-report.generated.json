@@ -4,25 +4,25 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "d87c5d38024ffab30a207f2c6a87506d03f3c87b"
+    "commit": "335aae768ad42df517c957915cd12ebe7cb8ead3"
   },
-  "generatedAt": "2026-12-21T14:42:32.429Z",
+  "generatedAt": "2026-12-22T13:44:56.523Z",
   "stats": {
-    "linesScanned": 2252,
-    "entriesDetected": 2148,
-    "valid": 2148,
+    "linesScanned": 2257,
+    "entriesDetected": 2153,
+    "valid": 2153,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1305,
-    "classified": 1090,
+    "withDescription": 1310,
+    "classified": 1094,
     "nameCollisionsKept": 0
   },
   "warnings": [
     "line 192: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 969: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1279: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1344: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
-    "line 1924: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 970: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1280: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1345: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
+    "line 1926: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -32,12 +32,12 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 641
+      "count": 642
     },
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 303
+      "count": 304
     },
     {
       "slug": "frontend",
@@ -52,7 +52,7 @@
     {
       "slug": "backend",
       "label": "Backend",
-      "count": 70
+      "count": 71
     },
     {
       "slug": "react",
@@ -62,12 +62,12 @@
     {
       "slug": "mobile",
       "label": "Mobile",
-      "count": 59
+      "count": 60
     },
     {
       "slug": "student",
       "label": "Student",
-      "count": 47
+      "count": 49
     },
     {
       "slug": "design",
