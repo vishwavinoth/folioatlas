@@ -4,25 +4,25 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "96279761dae55dbfd83b78a0cbd083e79b69db3c"
+    "commit": "e99af72f3211cd3ce94dafa5acb21cf970ee609a"
   },
-  "generatedAt": "2026-12-25T13:24:06.282Z",
+  "generatedAt": "2026-12-26T12:42:36.827Z",
   "stats": {
-    "linesScanned": 2276,
-    "entriesDetected": 2172,
-    "valid": 2172,
+    "linesScanned": 2284,
+    "entriesDetected": 2180,
+    "valid": 2180,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1328,
-    "classified": 1108,
+    "withDescription": 1336,
+    "classified": 1116,
     "nameCollisionsKept": 0
   },
   "warnings": [
-    "line 194: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 979: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1293: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1358: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
-    "line 1942: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 195: unencoded quotes stripped from URL — \"Akshay Abraham\"",
+    "line 981: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1296: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1361: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
+    "line 1949: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -32,17 +32,17 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 646
+      "count": 648
     },
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 312
+      "count": 315
     },
     {
       "slug": "frontend",
       "label": "Frontend",
-      "count": 112
+      "count": 113
     },
     {
       "slug": "devops-cloud",
@@ -67,12 +67,12 @@
     {
       "slug": "student",
       "label": "Student",
-      "count": 49
+      "count": 51
     },
     {
       "slug": "design",
       "label": "Design",
-      "count": 47
+      "count": 48
     },
     {
       "slug": "nextjs",
@@ -102,7 +102,7 @@
     {
       "slug": "security",
       "label": "Security",
-      "count": 24
+      "count": 25
     },
     {
       "slug": "nodejs",
