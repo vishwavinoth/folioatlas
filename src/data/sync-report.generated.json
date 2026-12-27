@@ -4,25 +4,25 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "e99af72f3211cd3ce94dafa5acb21cf970ee609a"
+    "commit": "ebddeaef27d513aa9dd6c79e2d67a5b191ab40f9"
   },
-  "generatedAt": "2026-12-26T12:42:36.827Z",
+  "generatedAt": "2026-12-27T12:55:07.993Z",
   "stats": {
-    "linesScanned": 2284,
-    "entriesDetected": 2180,
-    "valid": 2180,
+    "linesScanned": 2287,
+    "entriesDetected": 2183,
+    "valid": 2183,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1336,
-    "classified": 1116,
+    "withDescription": 1339,
+    "classified": 1118,
     "nameCollisionsKept": 0
   },
   "warnings": [
-    "line 195: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 981: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1296: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1361: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
-    "line 1949: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 196: unencoded quotes stripped from URL — \"Akshay Abraham\"",
+    "line 984: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1299: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1364: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
+    "line 1952: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -32,12 +32,12 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 648
+      "count": 649
     },
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 315
+      "count": 316
     },
     {
       "slug": "frontend",
@@ -52,7 +52,7 @@
     {
       "slug": "backend",
       "label": "Backend",
-      "count": 72
+      "count": 73
     },
     {
       "slug": "react",
