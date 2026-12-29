@@ -4,25 +4,25 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "1e8cd639f0f02750d8ba27e3f3fe558f8d80e5e9"
+    "commit": "7ab554b6eddb991443edf6a90713400edf9b2acd"
   },
-  "generatedAt": "2026-12-28T15:59:18.621Z",
+  "generatedAt": "2026-12-29T14:47:17.869Z",
   "stats": {
-    "linesScanned": 2269,
-    "entriesDetected": 2166,
-    "valid": 2166,
+    "linesScanned": 2274,
+    "entriesDetected": 2171,
+    "valid": 2171,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1327,
-    "classified": 1107,
+    "withDescription": 1331,
+    "classified": 1110,
     "nameCollisionsKept": 0
   },
   "warnings": [
     "line 194: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 978: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1291: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1356: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
-    "line 1939: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 981: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1295: recovered with lenient spacing — \"Md Mizan\"",
+    "line 1360: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
+    "line 1944: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -32,12 +32,12 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 638
+      "count": 639
     },
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 316
+      "count": 319
     },
     {
       "slug": "frontend",
@@ -80,13 +80,13 @@
       "count": 46
     },
     {
-      "slug": "data",
-      "label": "Data",
-      "count": 33
-    },
-    {
       "slug": "python",
       "label": "Python",
+      "count": 34
+    },
+    {
+      "slug": "data",
+      "label": "Data",
       "count": 33
     },
     {
@@ -115,6 +115,11 @@
       "count": 16
     },
     {
+      "slug": "php-laravel",
+      "label": "PHP / Laravel",
+      "count": 16
+    },
+    {
       "slug": "dotnet",
       "label": ".NET",
       "count": 15
@@ -122,11 +127,6 @@
     {
       "slug": "java",
       "label": "Java",
-      "count": 15
-    },
-    {
-      "slug": "php-laravel",
-      "label": "PHP / Laravel",
       "count": 15
     },
     {
@@ -140,13 +140,13 @@
       "count": 9
     },
     {
-      "slug": "founder",
-      "label": "Founder",
-      "count": 7
-    },
-    {
       "slug": "vue",
       "label": "Vue",
+      "count": 8
+    },
+    {
+      "slug": "founder",
+      "label": "Founder",
       "count": 7
     },
     {
