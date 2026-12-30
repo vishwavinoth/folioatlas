@@ -4,25 +4,24 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "7ab554b6eddb991443edf6a90713400edf9b2acd"
+    "commit": "76c648c05c550c0a0ae50e7b33dbc759ff9471db"
   },
-  "generatedAt": "2026-12-29T14:47:17.869Z",
+  "generatedAt": "2026-12-30T13:55:00.123Z",
   "stats": {
-    "linesScanned": 2274,
-    "entriesDetected": 2171,
-    "valid": 2171,
+    "linesScanned": 2278,
+    "entriesDetected": 2175,
+    "valid": 2175,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1331,
-    "classified": 1110,
+    "withDescription": 1336,
+    "classified": 1115,
     "nameCollisionsKept": 0
   },
   "warnings": [
     "line 194: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 981: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1295: recovered with lenient spacing — \"Md Mizan\"",
-    "line 1360: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
-    "line 1944: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 983: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1363: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
+    "line 1948: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -32,17 +31,17 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 639
+      "count": 641
     },
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 319
+      "count": 323
     },
     {
       "slug": "frontend",
       "label": "Frontend",
-      "count": 112
+      "count": 113
     },
     {
       "slug": "devops-cloud",
@@ -62,7 +61,7 @@
     {
       "slug": "mobile",
       "label": "Mobile",
-      "count": 60
+      "count": 61
     },
     {
       "slug": "student",
@@ -112,7 +111,7 @@
     {
       "slug": "flutter",
       "label": "Flutter",
-      "count": 16
+      "count": 17
     },
     {
       "slug": "php-laravel",
