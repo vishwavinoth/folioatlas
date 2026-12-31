@@ -4,24 +4,24 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "76c648c05c550c0a0ae50e7b33dbc759ff9471db"
+    "commit": "8cd1c495844fe61d57515aa540afb6c430dd7bfb"
   },
-  "generatedAt": "2026-12-30T13:55:00.123Z",
+  "generatedAt": "2026-12-31T14:09:02.458Z",
   "stats": {
-    "linesScanned": 2278,
-    "entriesDetected": 2175,
-    "valid": 2175,
+    "linesScanned": 2281,
+    "entriesDetected": 2178,
+    "valid": 2178,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1336,
-    "classified": 1115,
+    "withDescription": 1339,
+    "classified": 1118,
     "nameCollisionsKept": 0
   },
   "warnings": [
     "line 194: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 983: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1363: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
-    "line 1948: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 985: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1365: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
+    "line 1950: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -31,12 +31,12 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 641
+      "count": 643
     },
     {
       "slug": "ai-ml",
       "label": "AI / ML",
-      "count": 323
+      "count": 325
     },
     {
       "slug": "frontend",
@@ -46,7 +46,7 @@
     {
       "slug": "devops-cloud",
       "label": "DevOps & Cloud",
-      "count": 84
+      "count": 85
     },
     {
       "slug": "backend",
@@ -56,12 +56,12 @@
     {
       "slug": "react",
       "label": "React",
-      "count": 70
+      "count": 71
     },
     {
       "slug": "mobile",
       "label": "Mobile",
-      "count": 61
+      "count": 62
     },
     {
       "slug": "student",
@@ -81,7 +81,7 @@
     {
       "slug": "python",
       "label": "Python",
-      "count": 34
+      "count": 35
     },
     {
       "slug": "data",
@@ -106,12 +106,12 @@
     {
       "slug": "nodejs",
       "label": "Node.js",
-      "count": 18
+      "count": 19
     },
     {
       "slug": "flutter",
       "label": "Flutter",
-      "count": 17
+      "count": 18
     },
     {
       "slug": "php-laravel",
