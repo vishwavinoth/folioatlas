@@ -4,24 +4,24 @@
     "repository": "emmabostian/developer-portfolios",
     "file": "README.md",
     "branch": "master",
-    "commit": "8cd1c495844fe61d57515aa540afb6c430dd7bfb"
+    "commit": "28d494e7270b55108665e1827ca03262aedf540d"
   },
-  "generatedAt": "2026-12-31T14:09:02.458Z",
+  "generatedAt": "2027-01-01T14:45:02.073Z",
   "stats": {
-    "linesScanned": 2281,
-    "entriesDetected": 2178,
-    "valid": 2178,
+    "linesScanned": 2283,
+    "entriesDetected": 2180,
+    "valid": 2180,
     "duplicatesRemoved": 0,
     "quarantined": 0,
-    "withDescription": 1339,
-    "classified": 1118,
+    "withDescription": 1341,
+    "classified": 1120,
     "nameCollisionsKept": 0
   },
   "warnings": [
     "line 194: unencoded quotes stripped from URL — \"Akshay Abraham\"",
-    "line 985: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
-    "line 1365: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
-    "line 1950: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
+    "line 986: secondary link ignored — \"[Repo](https://jsn.cam/repo)\"",
+    "line 1366: description without brackets — \"Mobile App Developer Backend Software Engineer\"",
+    "line 1951: secondary link ignored — \"[Link](https://www.shubhamrdg.me)\"",
     "2 URL hash fragment(s) dropped during normalization",
     "2 entr(ies) whose initial does not match the upstream section letter"
   ],
@@ -31,7 +31,7 @@
     {
       "slug": "full-stack",
       "label": "Full Stack",
-      "count": 643
+      "count": 645
     },
     {
       "slug": "ai-ml",
@@ -61,7 +61,7 @@
     {
       "slug": "mobile",
       "label": "Mobile",
-      "count": 62
+      "count": 63
     },
     {
       "slug": "student",
